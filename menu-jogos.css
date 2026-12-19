@@ -1,0 +1,326 @@
+/* =========================================================
+   Brincando com a história — 2. Menu de jogos
+   Usa as variáveis, o fundo e o palco de style.css.
+   Medidas baseadas no frame do Figma (1440 × 1024).
+   ========================================================= */
+
+.menu-jogos {
+  --verde-escuro: #164f35;
+  --borda-cartao: #184e3d;
+  --marrom-menu: #4a351c;
+  --marrom-cartao: #4f3a1e;
+  --amarelo-risco: #f8bb33;
+  --fundo-cartao: #f7efdf;
+}
+
+/* ---------- Botão Voltar ---------- */
+.botao-voltar {
+  position: absolute;
+  left: 76px;
+  top: 61px;
+  width: 183px;
+  height: 59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding-right: 4px;
+  border: 2px solid var(--verde-escuro);
+  border-radius: 50px;
+  color: var(--verde-escuro);
+  font-family: var(--fonte-texto);
+  font-size: 27px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.botao-voltar:hover {
+  background: rgba(22, 79, 53, 0.08);
+}
+
+.botao-voltar:hover .botao-voltar__seta {
+  transform: translateX(-4px);
+}
+
+.botao-voltar__seta {
+  width: 22px;
+  height: 20px;
+  transition: transform 0.2s ease;
+}
+
+/* ---------- Título ---------- */
+.menu-cabecalho__titulo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 49px;
+  margin-left: -34px; /* no Figma o título fica um pouco à esquerda do centro */
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: 88px;
+  line-height: 141px;
+  color: var(--marrom-menu);
+  white-space: nowrap;
+}
+
+.menu-cabecalho__divisao {
+  position: absolute;
+  left: 554px;
+  top: 165px;
+  width: 291px;
+  height: 10px;
+  border-radius: 10px;
+  background: #f4b52b;
+}
+
+.menu-cabecalho__subtitulo {
+  position: absolute;
+  left: 453px;
+  top: 185px;
+  font-size: 41px;
+  line-height: normal;
+  color: var(--marrom-menu);
+  white-space: nowrap;
+}
+
+/* ---------- Cartões dos jogos ---------- */
+.cartao-jogo {
+  position: absolute;
+  top: 276px;
+  width: 489px;
+  height: 558px;
+  border: 2px solid var(--borda-cartao);
+  border-radius: 48px;
+  background: var(--fundo-cartao);
+  color: var(--marrom-cartao);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cartao-jogo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(24, 78, 61, 0.18);
+}
+
+.cartao-jogo--memoria { left: 180px; }
+.cartao-jogo--caca    { left: 728px; }
+
+/* Coordenadas internas medidas a partir do canto do cartão (sem a borda) */
+.cartao-jogo__arte {
+  position: absolute;
+  inset: -2px;
+  pointer-events: none;
+}
+
+.cartao-jogo__titulo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 265px;
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.cartao-jogo__texto {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 327px;
+  font-size: 26px;
+  line-height: normal;
+}
+
+.cartao-jogo--caca .cartao-jogo__texto {
+  top: 340px;
+}
+
+/* Riscos amarelos decorativos */
+.risco {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  border-radius: 20px;
+  background: var(--amarelo-risco);
+  transform: translate(-50%, -50%) rotate(var(--r));
+}
+
+/* ---------- Botão Jogar do cartão ---------- */
+.botao-jogo {
+  position: absolute;
+  left: 63px;
+  top: 436px;
+  width: 360px;
+  height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding-right: 28px;
+  border-radius: 200px;
+  background: var(--verde);
+  color: #fff;
+  font-family: var(--fonte-texto);
+  font-weight: 600;
+  font-size: 33px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botao-jogo:hover {
+  background: #184d37;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(30, 94, 67, 0.35);
+}
+
+.botao-jogo:focus-visible,
+.botao-voltar:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 4px;
+}
+
+.botao-jogo__icone {
+  width: 55px;
+  height: 42px;
+}
+
+/* ---------- Arte do Jogo da Memória ---------- */
+.carta {
+  position: absolute;
+  width: 186.08px;
+  height: 154.55px;
+  border: 5px solid #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(74, 53, 28, 0.18);
+  transform: translate(-50%, -50%) rotate(var(--r));
+}
+
+.carta--verso {
+  left: 330.4px;
+  top: 170.1px;
+  --r: 8.44deg;
+  background: var(--verde-escuro);
+}
+
+.carta__casa {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 60.5px;
+  height: 60.5px;
+  /* posição do ícone no Figma, relativa ao centro da carta */
+  transform: translate(-50%, -50%) rotate(4.5deg);
+}
+
+/* Espaço da foto (sem imagem por enquanto) */
+.carta--foto {
+  left: 200.6px;
+  top: 150px;
+  --r: -13.63deg;
+  background: #e9dcc0;
+}
+
+/* ---------- Arte do Caça-palavras ---------- */
+.grade-palavras {
+  position: absolute;
+  left: 92px;
+  top: 33px;
+  width: 298px;
+  height: 228px;
+  padding: 7px 8px;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: repeat(7, 1fr);
+  align-items: center;
+  border: 4px solid var(--verde);
+  border-radius: 8px;
+  background: #faf4e6;
+  font-family: var(--fonte-texto);
+  font-weight: 700;
+  font-size: 18px;
+  color: #33261a;
+}
+
+.grade-palavras__destaque {
+  height: 24px;
+  border-radius: 12px;
+  background: #f9d77a;
+}
+
+.grade-palavras__letra {
+  position: relative;
+  text-align: center;
+  line-height: 1;
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 760px) {
+  .botao-voltar,
+  .menu-cabecalho__titulo,
+  .menu-cabecalho__divisao,
+  .menu-cabecalho__subtitulo {
+    position: static;
+    margin: 0;
+  }
+
+  .botao-voltar {
+    align-self: flex-start;
+    width: auto;
+    height: 44px;
+    padding: 0 20px;
+    gap: 12px;
+    font-size: 20px;
+  }
+
+  .menu-cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .menu-cabecalho__titulo {
+    font-size: 44px;
+    line-height: 1.2;
+    white-space: normal;
+  }
+
+  .menu-cabecalho__divisao {
+    width: 160px;
+    height: 7px;
+    margin: 8px 0 14px;
+  }
+
+  .menu-cabecalho__subtitulo {
+    font-size: 22px;
+    white-space: normal;
+  }
+
+  /* Os cartões mantêm o desenho do desktop, reduzidos */
+  .jogos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .cartao-jogo {
+    position: relative;
+    left: auto;
+    top: auto;
+    flex: none;
+    transform: scale(0.68);
+    transform-origin: top center;
+    margin: 0 -60px -178px; /* tira da largura e da altura o que a escala reduziu */
+  }
+
+  .cartao-jogo:hover {
+    transform: scale(0.68);
+    box-shadow: none;
+  }
+}

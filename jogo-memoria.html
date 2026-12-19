@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Memória — Brincando com a história</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Damion&family=Inria+Serif:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="jogo-memoria.css">
+</head>
+<body>
+  <!-- Jogo da Memória - Tela do Jogo -->
+  <main class="tela-inicial jogo-memoria">
+    <div class="palco" id="palco">
+
+      <a href="menu-jogos.html" class="jm-voltar">
+        <svg class="jm-voltar__seta" viewBox="0 0 29 25" aria-hidden="true">
+          <path d="M27 12.5 H5 M13 3 L3 12.5 L13 22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Voltar</span>
+      </a>
+
+      <header class="jm-cabecalho">
+        <h1 class="jm-cabecalho__titulo">Jogo da Memória</h1>
+        <p class="jm-cabecalho__subtitulo">Encontre os pares de imagens relacionadas <br>ao patrimônio histórico da nossa região!</p>
+      </header>
+
+      <!-- Visor de tempo e pares -->
+      <div class="jm-visor" role="status" aria-live="polite">
+        <svg class="jm-visor__relogio" viewBox="0 0 36 40" aria-hidden="true">
+          <rect x="14" y="1" width="8" height="4" rx="1.5" fill="#164f35"/>
+          <path d="M29 9 l3 -3" stroke="#164f35" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="18" cy="23" r="15" fill="#8fa98d" stroke="#164f35" stroke-width="3"/>
+          <path d="M18 14 V23 L24 27" fill="none" stroke="#164f35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="jm-visor__medida jm-visor__medida--tempo">
+          <span class="jm-visor__rotulo">Tempo</span>
+          <strong class="jm-visor__valor" id="tempo">02:00</strong>
+        </div>
+        <span class="jm-visor__divisao" aria-hidden="true"></span>
+        <div class="jm-visor__medida jm-visor__medida--pares">
+          <span class="jm-visor__rotulo">Pares</span>
+          <strong class="jm-visor__valor" id="pares">0 / 6</strong>
+        </div>
+      </div>
+
+      <!-- Cartas: montadas pelo jogo-memoria.js -->
+      <div class="jm-tabuleiro" id="tabuleiro" aria-label="Cartas do jogo da memória"></div>
+
+      <!-- Aviso de fim de jogo (até existir a tela de conclusão) -->
+      <div class="jm-aviso" id="aviso" hidden>
+        <div class="jm-aviso__caixa">
+          <h2 class="jm-aviso__titulo" id="aviso-titulo"></h2>
+          <p class="jm-aviso__texto" id="aviso-texto"></p>
+          <button type="button" class="jm-aviso__botao" id="jogar-de-novo">Jogar de novo</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="jogo-memoria.js"></script>
+</body>
+</html>

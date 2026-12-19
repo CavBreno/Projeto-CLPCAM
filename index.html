@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brincando com a história</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Damion&family=Inria+Serif:wght@700&family=Nunito:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. Tela Inicial -->
+  <main class="tela-inicial">
+    <div class="palco" id="palco">
+
+      <!-- Título, subtítulo e botões -->
+      <section class="intro">
+        <h1 class="intro__titulo">Brincando<br>com a história</h1>
+        <span class="intro__divisao" aria-hidden="true"></span>
+        <p class="intro__subtitulo">Conheça, jogue e valorize o patrimônio<br>da nossa região!</p>
+
+        <nav class="botoes">
+          <a href="menu-jogos.html" class="botao botao--jogar">
+            <svg class="icone-joystick" viewBox="0 0 74 57" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <!-- cabo -->
+              <path d="M37 17 V11 c0 -3 2 -5 5 -5 h4 c3 0 5 -2 5 -5"/>
+              <!-- corpo do controle -->
+              <path d="M19 17 h36 c9 0 15 6 16.5 15 l1 12 c0.6 6 -3 10 -8 10 c-3.5 0 -6 -2 -8 -5 l-3.5 -6 h-31 l-3.5 6 c-2 3 -4.5 5 -8 5 c-5 0 -8.6 -4 -8 -10 l1 -12 C4 23 10 17 19 17 Z"/>
+              <!-- direcional -->
+              <path d="M20 26 v12 M14 32 h12"/>
+              <!-- botões -->
+              <circle cx="54" cy="27" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="54" cy="37" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="49" cy="32" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="59" cy="32" r="2" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Jogar</span>
+            <svg class="icone-seta" viewBox="0 0 40 32" aria-hidden="true">
+              <path d="M2 12 h20 V3 L38 16 L22 29 V20 H2 Z" fill="currentColor"/>
+            </svg>
+          </a>
+
+          <a href="#sobre" class="botao botao--sobre" data-destino="sobre">
+            <span class="icone-info" aria-hidden="true">i</span>
+            <span>Sobre o projeto</span>
+          </a>
+        </nav>
+      </section>
+
+      <!-- Fotos das cidades (molduras sem foto, por enquanto) -->
+      <section class="cidades" aria-label="Cidades da região">
+        <figure class="polaroid polaroid--garanhuns">
+          <div class="polaroid__foto"><!-- foto de Garanhuns entra aqui --></div>
+          <figcaption class="polaroid__legenda">Garanhuns</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--paranatama">
+          <div class="polaroid__foto"><!-- foto de Paranatama entra aqui --></div>
+          <figcaption class="polaroid__legenda">Paranatama</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--saloa">
+          <div class="polaroid__foto"><!-- foto de Saloá entra aqui --></div>
+          <figcaption class="polaroid__legenda">Saloá</figcaption>
+        </figure>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

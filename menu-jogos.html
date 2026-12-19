@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escolha seu desafio — Brincando com a história</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Damion&family=Inria+Serif:wght@700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- style.css traz as cores, fontes, fundo e o palco escalável compartilhados -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu-jogos.css">
+</head>
+<body>
+  <!-- 2. Menu de jogos -->
+  <main class="tela-inicial menu-jogos">
+    <div class="palco" id="palco">
+
+      <a href="index.html" class="botao-voltar">
+        <svg class="botao-voltar__seta" viewBox="0 0 22 20" aria-hidden="true">
+          <path d="M20 10 H4 M10 2 L2 10 L10 18" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Voltar</span>
+      </a>
+
+      <header class="menu-cabecalho">
+        <h1 class="menu-cabecalho__titulo">Escolha seu desafio</h1>
+        <span class="menu-cabecalho__divisao" aria-hidden="true"></span>
+        <p class="menu-cabecalho__subtitulo">Qual jogo você quer jogar?</p>
+      </header>
+
+      <div class="jogos">
+
+        <!-- Jogo da Memória -->
+        <article class="cartao-jogo cartao-jogo--memoria">
+          <div class="cartao-jogo__arte" aria-hidden="true">
+            <span class="risco" style="--x:98.9px; --y:197.6px; --w:8.8px;  --h:26.6px; --r:-158.85deg"></span>
+            <span class="risco" style="--x:70.9px; --y:144.4px; --w:7.5px;  --h:26.6px; --r:-78.09deg"></span>
+            <span class="risco" style="--x:76.7px; --y:175.7px; --w:8.3px;  --h:28.2px; --r:-117.95deg"></span>
+            <span class="risco" style="--x:441.4px; --y:89.3px;  --w:8.8px; --h:26.6px; --r:36.03deg"></span>
+            <span class="risco" style="--x:454.8px; --y:147.9px; --w:7.5px; --h:26.6px; --r:116.79deg"></span>
+            <span class="risco" style="--x:457.2px; --y:116.3px; --w:8.3px; --h:28.2px; --r:76.93deg"></span>
+
+            <!-- verso da carta -->
+            <div class="carta carta--verso">
+              <svg class="carta__casa" viewBox="0 0 60 60" aria-hidden="true">
+                <path d="M30 6 L4 28 H12 V54 H48 V28 H56 Z" fill="#fff"/>
+                <path d="M30 18 L18 28.5 V46 H42 V28.5 Z" fill="#164f35"/>
+                <rect x="26" y="34" width="8" height="12" fill="#fff"/>
+              </svg>
+            </div>
+            <!-- frente da carta: foto entra aqui depois -->
+            <div class="carta carta--foto"></div>
+          </div>
+
+          <h2 class="cartao-jogo__titulo">Jogo da Memória</h2>
+          <p class="cartao-jogo__texto">Encontre os pares de imagens<br>relacionadas ao patrimônio<br>histórico da nossa região!</p>
+
+          <a href="jogo-memoria.html" class="botao-jogo">
+            <svg class="botao-jogo__icone" viewBox="0 0 74 57" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M37 17 V11 c0 -3 2 -5 5 -5 h4 c3 0 5 -2 5 -5"/>
+              <path d="M19 17 h36 c9 0 15 6 16.5 15 l1 12 c0.6 6 -3 10 -8 10 c-3.5 0 -6 -2 -8 -5 l-3.5 -6 h-31 l-3.5 6 c-2 3 -4.5 5 -8 5 c-5 0 -8.6 -4 -8 -10 l1 -12 C4 23 10 17 19 17 Z"/>
+              <path d="M20 26 v12 M14 32 h12"/>
+              <circle cx="54" cy="27" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="54" cy="37" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="49" cy="32" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="59" cy="32" r="2" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Jogar</span>
+          </a>
+        </article>
+
+        <!-- Caça-palavras -->
+        <article class="cartao-jogo cartao-jogo--caca">
+          <div class="cartao-jogo__arte" aria-hidden="true">
+            <span class="risco" style="--x:416.7px; --y:93.4px;  --w:8.8px; --h:26.6px; --r:46.47deg"></span>
+            <span class="risco" style="--x:418.6px; --y:152.4px; --w:7.5px; --h:26.6px; --r:129.86deg"></span>
+            <span class="risco" style="--x:426.6px; --y:122.4px; --w:6.7px; --h:26.8px; --r:89.63deg"></span>
+            <span class="risco" style="--x:66.9px;  --y:195.5px; --w:8.8px; --h:26.6px; --r:-130.84deg"></span>
+            <span class="risco" style="--x:67.8px;  --y:136.4px; --w:7.5px; --h:26.6px; --r:-47.44deg"></span>
+            <span class="risco" style="--x:58.3px;  --y:166px;   --w:6.7px; --h:26.8px; --r:-87.68deg"></span>
+
+            <!-- grade montada pelo script.js -->
+            <div class="grade-palavras" id="grade-palavras"></div>
+          </div>
+
+          <h2 class="cartao-jogo__titulo">Caça-palavras</h2>
+          <p class="cartao-jogo__texto">Encontre palavras e descubra<br>mais sobre nosso patrimônio.</p>
+
+          <!-- TODO: trocar "#" por "caca-palavras.html" quando a tela existir -->
+          <a href="#" class="botao-jogo" data-destino="caca-palavras">
+            <svg class="botao-jogo__icone" viewBox="0 0 74 57" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M37 17 V11 c0 -3 2 -5 5 -5 h4 c3 0 5 -2 5 -5"/>
+              <path d="M19 17 h36 c9 0 15 6 16.5 15 l1 12 c0.6 6 -3 10 -8 10 c-3.5 0 -6 -2 -8 -5 l-3.5 -6 h-31 l-3.5 6 c-2 3 -4.5 5 -8 5 c-5 0 -8.6 -4 -8 -10 l1 -12 C4 23 10 17 19 17 Z"/>
+              <path d="M20 26 v12 M14 32 h12"/>
+              <circle cx="54" cy="27" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="54" cy="37" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="49" cy="32" r="2" fill="currentColor" stroke="none"/>
+              <circle cx="59" cy="32" r="2" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Jogar</span>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
